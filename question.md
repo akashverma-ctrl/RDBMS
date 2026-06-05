@@ -1,5 +1,3 @@
-Excellent questions. These are the kinds of questions that separate someone who **uses SQL** from someone who **understands databases**.
-
 ---
 
 # 1. Where is schema information stored internally?
@@ -524,7 +522,3 @@ The database itself needs structured storage for users, permissions, metadata, a
 The optimizer needs metadata such as columns, indexes, constraints, and statistics to generate efficient execution plans.
 
 ---
-
-At this point, you're starting to cross from **SQL user** into **database internals** territory.
-
-The next topic I would strongly recommend is **Data Types**, because almost every table, index, query, and performance discussion depends on understanding data types correctly.
