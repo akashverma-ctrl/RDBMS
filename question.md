@@ -1,3 +1,4 @@
+
 ---
 
 # 1. Where is schema information stored internally?
